@@ -1,5 +1,9 @@
 # Listening
 
+> [!WARNING]
+> Service temporarily unavailable. Figuring it out.<br>
+> See more: https://support.last.fm/t/api-keys-will-require-pro-from-1st-december/121030
+
 A self-hosted fullscreen Last.fm now-playing display with artwork, local weather, listening statistics, and embeddable status endpoints. Made in spite because Last.fm's `/now` profile endpoint is a premium only feature, and is... pretty bad... for the lack of a better word.
 
 <p align="center">
